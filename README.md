@@ -19,10 +19,10 @@ follow the same pattern.
 ```toml
 [dependencies]
 # Native (default): Slack + Discord + a reqwest transport + concurrent fan-out.
-shoutrrr = "0.4"
+shoutrrr = "0.5"
 
 # WASM / Cloudflare Workers: drop reqwest, use the Workers fetch transport.
-shoutrrr = { version = "0.4", default-features = false, features = ["slack", "discord", "worker", "fanout"] }
+shoutrrr = { version = "0.5", default-features = false, features = ["slack", "discord", "worker", "fanout"] }
 ```
 
 To track unreleased changes, point at the repository instead:
